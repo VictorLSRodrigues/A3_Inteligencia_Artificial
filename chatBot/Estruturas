@@ -6,12 +6,9 @@
 	</category>
 </aiml>
 
-#Interação
 <category>
     <pattern>MEU NOME E *</pattern>
-    <template>É um prazer te conhecer, 
-        <set name="userName"><star/></set>.
-    </template>
+    <template>É um prazer te conhecer, <set name="userName"><star/></set>.</template>
 </category>
 
 #Aleatorização Perguntas Frequentes
