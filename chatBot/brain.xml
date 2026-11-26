@@ -1,18 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
 <aiml>
-#Usuario
     <category>
         <pattern>MEU NOME E *</pattern>
-        <template>É um prazer te conhecer, 
-            <set name="userName">
-                <star/>
-            </set>.
-        </template>
+        <template>É um prazer te conhecer, <set name="userName"><star/></set>.</template>
     </category>
-
-<category>
-    <pattern>SIM</pattern>
-    <template>Ótimo! Escolha uma nova receita digitando:\n
-        Eu gostaria de 
+    <category>
+        <pattern>SIM</pattern>
+        <template>Ótimo! Escolha uma nova receita digitando:\n
+        Eu gostaria de fazer
         \n--- PRATOS PRINCIPAIS ---\n
         - um hamburguer\n
         - um ovo\n
@@ -28,41 +23,30 @@
         - uma comida vegetariana\n
         \n--- SOBREMESAS E BEBIDAS ---\n
         - uma sobremesa\n
-        - uma bebida\n
         - um drink\n
         \n--- COMIDA MEXICANA ---\n
         - uma comida mexicana\n
     </template>
-</category>
-
-
+    </category>
     <category>
         <pattern>NAO</pattern>
-        <template>Obrigado por usar o Livro de Receitas! Até mais, <get name="userName"/>
-.</template>
+        <template>Obrigado por usar o Livro de Receitas! Até mais, <get name="userName"/>.</template>
     </category>
-
-#Receitas
-
-#ENTRADA ---------------------------------------------------------------------------------------------------------------------------------------------
-<category>
-    <pattern>GOSTARIA DE FAZER UMA ENTRADA</pattern>
-    <template>
+    <category>
+        <pattern>GOSTARIA DE FAZER UMA ENTRADA</pattern>
+        <template>
         QUAL TIPO DE ENTRADA VOCÊ DESEJA?\n
         - Patê de azeitona preta\n
         - Vinagrete de polvo\n
         - Bolinho de feijoada\n
         - Caldo de camarão\n
         <think>
-            <set name="topic">ENTRADA</set>
-        </think>
-    </template>
-</category>
-
-<topic name="ENTRADA">
-
+                <set name="topic">ENTRADA</set>
+            </think>
+        </template>
+    </category>
     <category>
-        <pattern>PATÊ DE AZEITONA PRETA</pattern>
+        <pattern>PATE DE AZEITONA PRETA</pattern>
         <template>
             RECEITA DE PATÊ DE AZEITONA PRETA:\n
             \nIngredientes:\n
@@ -80,7 +64,6 @@
             \nDESEJA VER OUTRA RECEITA?
         </template>
     </category>
-
     <category>
         <pattern>VINAGRETE DE POLVO</pattern>
         <template>
@@ -101,7 +84,6 @@
             \nDESEJA VER OUTRA RECEITA?
         </template>
     </category>
-
     <category>
         <pattern>BOLINHO DE FEIJOADA</pattern>
         <template>
@@ -120,9 +102,8 @@
             \nDESEJA VER OUTRA RECEITA?
         </template>
     </category>
-
     <category>
-        <pattern>CALDO DE CAMARÃO</pattern>
+        <pattern>CALDO DE CAMARAO</pattern>
         <template>
             RECEITA DE CALDO DE CAMARÃO:\n
             \nIngredientes:\n
@@ -143,25 +124,17 @@
             \nDESEJA VER OUTRA RECEITA?
         </template>
     </category>
-
-</topic>
-
-# COMIDA MEXICANA ---------------------------------------------------------------------------------------------------------------------------------------------
-
-<category>
-    <pattern>GOSTARIA DE FAZER UMA COMIDA MEXICANA</pattern>
-    <template>
+    <category>
+        <pattern>GOSTARIA DE FAZER UMA COMIDA MEXICANA</pattern>
+        <template>
         Você prefere a comida apimentada ou sem pimenta?\n
         - Apimentada\n
-        - Sem pimenta
+        - Sem pimenta\n
         <think>
-            <set name="topic">MEXICANA</set>
-        </think>
-    </template>
-</category>
-
-<topic name="MEXICANA">
-
+                <set name="topic">MEXICANA</set>
+            </think>
+        </template>
+    </category>
     <category>
         <pattern>APIMENTADA</pattern>
         <template>
@@ -169,13 +142,12 @@
             - Tacos de camarão picante\n
             - Burritos de chipotle\n
             - Nachos com habanero\n
-            - Molho verde apimentado
+            - Molho verde apimentado\n
             <think>
-                <set name="topic">Apimentada</set>
+                <set name="topic">APIMENTADA</set>
             </think>
         </template>
     </category>
-
     <category>
         <pattern>SEM PIMENTA</pattern>
         <template>
@@ -183,19 +155,14 @@
             - Enchiladas\n
             - Tamales\n
             - Sopa tortilla\n
-            - Churros
+            - Churros\n
             <think>
-                <set name="topic">Sem_pimenta</set>
+                <set name="topic">SEM_PIMENTA</set>
             </think>
         </template>
     </category>
-
-</topic>
-
-<topic name="Apimentada">
-
     <category>
-        <pattern>TACOS DE CAMARÃO PICANTE</pattern>
+        <pattern>TACOS DE CAMARAO PICANTE</pattern>
         <template>
             Receita de Tacos de camarão picante:\n
             \nIngredientes:\n
@@ -213,7 +180,6 @@
             \nDeseja ver outra receita?
         </template>
     </category>
-
     <category>
         <pattern>NACHOS COM HABANERO</pattern>
         <template>
@@ -232,7 +198,6 @@
             \nDeseja ver outra receita?
         </template>
     </category>
-
     <category>
         <pattern>MOLHO VERDE APIMENTADO</pattern>
         <template>
@@ -250,11 +215,6 @@
             \nDeseja ver outra receita?
         </template>
     </category>
-
-</topic>
-
-<topic name="Sem_pimenta">
-
     <category>
         <pattern>ENCHILADAS</pattern>
         <template>
@@ -274,7 +234,6 @@
             \nDeseja ver outra receita?
         </template>
     </category>
-
     <category>
         <pattern>TAMALES</pattern>
         <template>
@@ -292,7 +251,6 @@
             \nDeseja ver outra receita?
         </template>
     </category>
-
     <category>
         <pattern>SOPA TORTILLA</pattern>
         <template>
@@ -311,7 +269,6 @@
             \nDeseja ver outra receita?
         </template>
     </category>
-
     <category>
         <pattern>CHURROS</pattern>
         <template>
@@ -333,28 +290,21 @@
             \nDeseja ver outra receita?
         </template>
     </category>
-
-</topic>
-
-#HAMBURGUER ---------------------------------------------------------------------------------------------------------------------------------------------
     <category>
         <pattern>GOSTARIA DE FAZER UM HAMBURGUER</pattern>
         <template>
-        QUAL TIPO DE HAMBURGUER VOCÊ DESEJA?
-        -X Tudo
-        -X Frango 
-        -X Vegetariano
+        QUAL TIPO DE HAMBURGUER VOCÊ DESEJA?\n
+        - X Tudo\n
+        - X Frango\n
+        - X Vegetariano\n
             <think>
                 <set name="topic">HAMBURGUER</set>
             </think>
         </template>
     </category>
-
-    <topic name="HAMBURGUER">
-
-     <category>
-            <pattern>X Tudo</pattern>
-            <template>
+    <category>
+        <pattern>X TUDO</pattern>
+        <template>
             RECEITA DE HAMBURGUER COM TUDO:\n
             \nIngredientes:\n
             - 1 pão de hamburguer\n
@@ -367,45 +317,44 @@
             - 50g de bacon\n
             - 2 fatias de presunto\n
             \nModo de preparo:\n
-            1.Frite o ovo com a gema dura\n
-            2.Frite o bacon.\n
-            3.Corte o pão 2 vezes e passe maionese.\n
-            4.Frite o hambúrguer e monte o lanche\n
-            5.Coloque o ovo frito na fatia de pão, depois 1 fatia de mussarela e presunto sobre o ovo.\n
-            6.Coloque a segunda fatia do pão, o hambúrguer, outra fatia de mussarela, o bacon frito, a última fatia de presunto, o tomate e o alface.\n
-            7.Cubra-o com o pão.\n
+            1. Frite o ovo com a gema dura\n
+            2. Frite o bacon\n
+            3. Corte o pão 2 vezes e passe maionese\n
+            4. Frite o hambúrguer e monte o lanche\n
+            5. Coloque o ovo frito na fatia de pão, depois 1 fatia de mussarela e presunto sobre o ovo\n
+            6. Coloque a segunda fatia do pão, o hambúrguer, outra fatia de mussarela, o bacon frito, a última fatia de presunto, o tomate e o alface\n
+            7. Cubra-o com o pão\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>  
-
-        <category>
-            <pattern>X Frango </pattern>
-            <template>
+        </template>
+    </category>
+    <category>
+        <pattern>X FRANGO</pattern>
+        <template>
             RECEITA DE HAMBURGUER DE FRANGO:\n
             \nIngredientes:\n
-            - 600 g de frango moído \n
-            - 1 cebola ralada \n
+            - 600 g de frango moído\n
+            - 1 cebola ralada\n
             - 2 colheres (sopa) de farinha de rosca\n
             - 1 clara de ovo\n
-            - 1 colher (sopa) de mostarda \n
-            - 2 colheres (chá) de azeite \n
-            - sal a gosto \n
+            - 1 colher (sopa) de mostarda\n
+            - 2 colheres (chá) de azeite\n
+            - sal a gosto\n
             \nModo de preparo:\n
-            1.Preaqueça o forno a 180ºC (temperatura média)\n
-            2.Se preferir, em vez de comprar o frango moído, bata os 600 g de peito frango desossado e sem a pele no processador de alimentos até obter uma mistura lisa. \n
-            3.Numa tigela, coloque todos os ingredientes, exceto o azeite.\n
-            4.Misture com as mãos até obter uma massa compacta e lisa. Cubra com filme e leve à geladeira por 15 minutos. \n
-            5.Divida a massa em 4 partes. Com as mãos, faça uma bola com cada parte e aperte cada uma para formar hambúrgueres bem redondos. \n
-            6.Leve uma frigideira antiaderente ao fogo médio. Quando aquecer, coloque 1 colher (chá) de azeite e espalhe, girando a frigideira. Coloque dois hambúrgueres e deixe dourar por 3 minutos de cada lado. \n
-            7.Cubra-o com o pão.\n
-            </template>
-        </category>
-
-        <category>
-            <pattern>X Vegetariano</pattern>
-            <template>
+            1. Preaqueça o forno a 180ºC (temperatura média)\n
+            2. Se preferir, em vez de comprar o frango moído, bata os 600 g de peito frango desossado e sem a pele no processador de alimentos até obter uma mistura lisa\n
+            3. Numa tigela, coloque todos os ingredientes, exceto o azeite\n
+            4. Misture com as mãos até obter uma massa compacta e lisa. Cubra com filme e leve à geladeira por 15 minutos\n
+            5. Divida a massa em 4 partes. Com as mãos, faça uma bola com cada parte e aperte cada uma para formar hambúrgueres bem redondos\n
+            6. Leve uma frigideira antiaderente ao fogo médio. Quando aquecer, coloque 1 colher (chá) de azeite e espalhe, girando a frigideira. Coloque dois hambúrgueres e deixe dourar por 3 minutos de cada lado\n
+            7. Cubra-o com o pão\n
+            \nDESEJA VER OUTRA RECEITA?
+        </template>
+    </category>
+    <category>
+        <pattern>X VEGETARIANO</pattern>
+        <template>
             RECEITA DE HAMBURGUER VEGETARIANO:\n
-             \nIngredientes:\n
+            \nIngredientes:\n
             - 3 cenouras médias descascadas\n
             - 1 maçã vermelha sem casca\n
             - 1 ovo\n
@@ -418,34 +367,27 @@
             - 4 fatias de tomate\n
             - 2 colheres (sopa) de maionese\n
             \nModo de preparo:\n
-            1.Rale as cenouras e a maçã no ralo fino\n
-            2.Esprema bem para retirar todo o líquido e coloque numa tigela\n
-            3.Acrescente o ovo, a cebola, a salsa e a farinha de rosca. Tempere com sal e pimenta­do-reino a gosto.\n
-            4.Frite o hambúrguer e monte o lanche\n
-            5.Molde 4 hambúrgueres e passe-os em farinha de rosca.\n
-            6.Em uma frigideira grande antiaderente untada com óleo, frite os hambúrgueres em fogo baixo até dourarem dos dois lados.\n
-            7.Corte os pães ao meio e monte os sanduíches com o hambúrguer, o queijo, a alface, o tomate e a maionese.\n
+            1. Rale as cenouras e a maçã no ralo fino\n
+            2. Esprema bem para retirar todo o líquido e coloque numa tigela\n
+            3. Acrescente o ovo, a cebola, a salsa e a farinha de rosca. Tempere com sal e pimenta-do-reino a gosto\n
+            4. Frite o hambúrguer e monte o lanche\n
+            5. Molde 4 hambúrgueres e passe-os em farinha de rosca\n
+            6. Em uma frigideira grande antiaderente untada com óleo, frite os hambúrgueres em fogo baixo até dourarem dos dois lados\n
+            7. Corte os pães ao meio e monte os sanduíches com o hambúrguer, o queijo, a alface, o tomate e a maionese\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        
-
-    </topic>
-
-#OVO ---------------------------------------------------------------------------------------------------------------------------------------------
-<category>
-    <pattern>GOSTARIA DE FAZER UM OVO</pattern>
-    <template>
+        </template>
+    </category>
+    <category>
+        <pattern>GOSTARIA DE FAZER UM OVO</pattern>
+        <template>
         QUAL TIPO DE OVO VOCÊ DESEJA?\n
         - Mexido\n
         - Cozido\n
-
-        \nDeseja ver outra receita?
+        <think>
+            <set name="topic">OVO</set>
+        </think>
     </template>
-</category>
-
-<topic name="OVO">
+    </category>
     <category>
         <pattern>MEXIDO</pattern>
         <template>
@@ -466,7 +408,6 @@
             \nDeseja ver outra receita?
         </template>
     </category>
-
     <category>
         <pattern>COZIDO</pattern>
         <template>
@@ -489,26 +430,21 @@
             \nDeseja ver outra receita?
         </template>
     </category>
-</topic>
-
-#PIZZA ---------------------------------------------------------------------------------------------------------------------------------------------
-<category>
-    <pattern>GOSTARIA DE FAZER UMA PIZZA</pattern>
-    <template>
+    <category>
+        <pattern>GOSTARIA DE FAZER UMA PIZZA</pattern>
+        <template>
         QUAL TIPO DE PIZZA VOCÊ DESEJA?\n
         - Calabresa\n
         - Frango com Catupiry\n
-
-        \nDeseja ver outra receita?
+        <think>
+            <set name="topic">PIZZA</set>
+        </think>
     </template>
-</category>
-
-<topic name="PIZZA">
+    </category>
     <category>
         <pattern>CALABRESA</pattern>
         <template>
             Receita de Pizza de Calabresa:\n
-
             \nIngredientes:\n
             - 1 massa de pizza pronta ou caseira\n
             - 200ml de molho de tomate\n
@@ -517,8 +453,7 @@
             - 1 cebola fatiada\n
             - Orégano a gosto\n
             - Azeite\n
-
-            Modo de preparo:\n
+            \nModo de preparo:\n
             1. Preaqueça o forno a 250°C por 15 minutos\n
             2. Abra a massa em uma forma untada com azeite\n
             3. Espalhe o molho de tomate uniformemente\n
@@ -527,16 +462,13 @@
             6. Polvilhe orégano a gosto\n
             7. Leve ao forno por aproximadamente 15-20 minutos\n
             8. Retire quando a borda estiver dourada e o queijo derretido\n
-
             \nDeseja ver outra receita?
         </template>
     </category>
-
     <category>
         <pattern>FRANGO COM CATUPIRY</pattern>
         <template>
             Receita de Pizza de Frango com Catupiry:\n
-
             \nIngredientes:\n
             - 1 massa de pizza pronta ou caseira\n
             - 200ml de molho de tomate\n
@@ -546,7 +478,6 @@
             - 1 tomate fatiado (opcional)\n
             - Orégano a gosto\n
             - Azeite\n
-
             \nModo de preparo:\n
             1. Preaqueça o forno a 250°C por 15 minutos\n
             2. Abra a massa em uma forma untada com azeite\n
@@ -558,73 +489,55 @@
             8. Polvilhe orégano a gosto\n
             9. Leve ao forno por aproximadamente 15-20 minutos\n
             10. Retire quando a borda estiver dourada e o queijo derretido\n
-
             \nDeseja ver outra receita?
         </template>
     </category>
-</topic>
-
-#COXINHA ---------------------------------------------------------------------------------------------------------------------------------------------
     <category>
         <pattern>GOSTARIA DE FAZER UMA COXINHA</pattern>
         <template>
-        QUAL TIPO DE COXINHA VOCÊ DESEJA?
-        - Massa de coxinha
+        QUAL TIPO DE COXINHA VOCÊ DESEJA?\n
+        - Massa de coxinha\n
             <think>
                 <set name="topic">COXINHA</set>
             </think>
         </template>
     </category>
-
-    <topic name="COXINHA">
-
-<category>
-            <pattern>Massa de coxinha</pattern>
-            <template>
-             Receita de massa de coxinha:\n
-             \nIngredientes:\n
+    <category>
+        <pattern>MASSA DE COXINHA</pattern>
+        <template>
+            Receita de massa de coxinha:\n
+            \nIngredientes:\n
             - 2 copos de água\n
             - 1 colher de margarina\n
             - sal a gosto\n
             - 1 copo de leite\n
             - 1 cubo de caldo de galinha\n
             - 3 xícaras de trigo\n
-            - oléo para fritar
+            - óleo para fritar\n
             \nModo de preparo:\n
-            1. Coloque a água, o leite, a margarina, o caldo e o sal em uma panela e misture até ferver.\n
-            2. Abaixe o fogo e acrescente o trigo de uma só vez.\n
-            3. Mexa até obter uma massa lisa e homogênea.\n
-            4. Recheie da maneira que preferir.\n
-            5. Frite com oleo 
+            1. Coloque a água, o leite, a margarina, o caldo e o sal em uma panela e misture até ferver\n
+            2. Abaixe o fogo e acrescente o trigo de uma só vez\n
+            3. Mexa até obter uma massa lisa e homogênea\n
+            4. Recheie da maneira que preferir\n
+            5. Frite com óleo\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-        
-       
-
-
-    </topic>
-
-#BOLINHO DE AROZ ---------------------------------------------------------------------------------------------------------------------------------------------
-<category>
-    <pattern>GOSTARIA DE FAZER UM BOLINHO DE ARROZ</pattern>
-    <template>
+        </template>
+    </category>
+    <category>
+        <pattern>GOSTARIA DE FAZER UM BOLINHO DE ARROZ</pattern>
+        <template>
         QUAL TIPO DE BOLINHO DE ARROZ VOCÊ DESEJA?\n
         - Com queijo\n
         - Sem queijo\n
         - Com bacon\n
         <think>
-            <set name="topic">BOLINHO DE ARROZ</set>
-        </think>
-    </template>
-</category>
-
-    <topic name="BOLINHO DE ARROZ">
-
-
-        <category>
-            <pattern>COM QUEIJO</pattern>
-            <template>
+                <set name="topic">BOLINHO DE ARROZ</set>
+            </think>
+        </template>
+    </category>
+    <category>
+        <pattern>COM QUEIJO</pattern>
+        <template>
             Receita de bolinho de arroz com queijo:\n
             \nIngredientes:\n
             - 2 xícaras (chá) de arroz cozido\n
@@ -637,35 +550,28 @@
             - 1/2 xícara (chá) de amido de milho\n
             - 3 ovos\n
             \nModo de preparo:\n
-            1. Em um recipiente, misture todos os ingredientes até criar uma massa firme e encorpada.\n
-            2. Molde os bolinhos e frite-os no óleo quente, até que fiquem dourados.\n
-            3. Escorra sobre papel absorvente.\n
+            1. Em um recipiente, misture todos os ingredientes até criar uma massa firme e encorpada\n
+            2. Molde os bolinhos e frite-os no óleo quente, até que fiquem dourados\n
+            3. Escorra sobre papel absorvente\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-    </topic>
-
-#Cachorro Quente ---------------------------------------------------------------------------------------------------------------------------------------------
-<category>
-    <pattern>GOSTARIA DE FAZER UM CACHORRO QUENTE</pattern>
-    <template>
+        </template>
+    </category>
+    <category>
+        <pattern>GOSTARIA DE FAZER UM CACHORRO QUENTE</pattern>
+        <template>
         QUAL TIPO DE CACHORRO QUENTE VOCÊ DESEJA?\n
         - Com tudo\n
         <think>
-            <set name="topic">CACHORRO QUENTE</set>
-        </think>
-    </template>
-</category>
-
-    <topic name="Cachorro Quente">
-
-        <category>
-            <pattern>Com Tudo</pattern>
-            <template>
+                <set name="topic">CACHORRO QUENTE</set>
+            </think>
+        </template>
+    </category>
+    <category>
+        <pattern>COM TUDO</pattern>
+        <template>
             Receita de cachorro quente com tudo:\n
             \nIngredientes:\n
-            - 1 Salsicha\n
+            - 1 salsicha\n
             - 1 tomate\n
             - 1 copo de extrato de tomate\n
             - 1/2 medida do copo de extrato de tomate de água\n
@@ -674,108 +580,93 @@
             - 1 caixa de creme de leite\n
             - Batata palha a gosto\n
             - Ervilha a gosto\n
-            - ketchup,mostarda e maionese a gosto\n
+            - ketchup, mostarda e maionese a gosto\n
             - Milho verde a gosto\n
             \nModo de preparo:\n
-            1. Pique a cebola e o tomate, refogue bem na manteiga.\n
-            2. Acrescente o extrato de tomate, corte a salsicha em rodelas e deixe cozinhar a gosto, se presiso acrescente a medida de água.\n
-            3. Depois de cozinhar bem, acrescente o creme de leite e é so servir.\n
-            4. Acrescente batata palha, milho verde, ervilha, catchup, mostarda e maionese. Fica espetacular!\n
+            1. Pique a cebola e o tomate, refogue bem na manteiga\n
+            2. Acrescente o extrato de tomate, corte a salsicha em rodelas e deixe cozinhar a gosto, se precisar acrescente a medida de água\n
+            3. Depois de cozinhar bem, acrescente o creme de leite e é só servir\n
+            4. Acrescente batata palha, milho verde, ervilha, ketchup, mostarda e maionese. Fica espetacular!\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        
-
-    </topic>
-
-#Macarão ---------------------------------------------------------------------------------------------------------------------------------------------
-<category>
-    <pattern>GOSTARIA DE FAZER UM MACARRAO</pattern>
-    <template>
+        </template>
+    </category>
+    <category>
+        <pattern>GOSTARIA DE FAZER UM MACARRAO</pattern>
+        <template>
         QUAL TIPO DE MACARRÃO VOCÊ DESEJA?\n
         - Bolonhesa\n
         - Alho e óleo\n
         - Pesto\n
         - Carbonara\n
         <think>
-            <set name="topic">MACARRÃO</set>
-        </think>
-    </template>
-</category>
-
-    <topic name="Macarão">
-
-        <category>
-            <pattern>Bolanhesa</pattern>
-            <template>
-           Receita de macarrão a bolanhesa:\n
+                <set name="topic">MACARRÃO</set>
+            </think>
+        </template>
+    </category>
+    <category>
+        <pattern>BOLONHESA</pattern>
+        <template>
+           Receita de macarrão à bolonhesa:\n
            \nIngredientes:\n
-            - 1 Cebola\n
+            - 1 cebola\n
             - 5 azeitonas verdes picadas\n
-            - 2 Cubos de Caldo de carne ou legumes dissolvidos em 100ml de água\n
+            - 2 cubos de caldo de carne ou legumes dissolvidos em 100ml de água\n
             - 2 tomates picados\n
-            - 500g de Carne Moída\n
+            - 500g de carne moída\n
             - 1 colher de sopa de azeite de oliva\n
             - 2 latas de molho de tomate pronto\n
             - 1 cenoura\n
-            - 500g de Macarrão\n
-        
+            - 500g de macarrão\n
             \nModo de preparo:\n
-            1. Pique a cebola, refogue por alguns minutos em uma panela com óleo quente até dourar a cebola, mexendo para não queimar.\n
-            2. Misture a carne moída, deixe cozinhar por alguns minutos.\n
-            3. Adicione o caldo, o molho, os tomates picados, a cenoura cortada ao meio e mexa bem, deixe cozinhar por aproximadamente 40minutos em fogo baixo com a panela semi tampada. Descarte a cenoura depois que o molho estiver pronto.\n
-            4. Prepare o macarrão, misture o molho ao macarrão e sirva.\n
+            1. Pique a cebola, refogue por alguns minutos em uma panela com óleo quente até dourar a cebola, mexendo para não queimar\n
+            2. Misture a carne moída, deixe cozinhar por alguns minutos\n
+            3. Adicione o caldo, o molho, os tomates picados, a cenoura cortada ao meio e mexa bem, deixe cozinhar por aproximadamente 40 minutos em fogo baixo com a panela semitampada. Descarte a cenoura depois que o molho estiver pronto\n
+            4. Prepare o macarrão, misture o molho ao macarrão e sirva\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        <category>
-            <pattern>Aléo e oleo</pattern>
-            <template>
-           Receita de macarrão aleo e oleo:\n
+        </template>
+    </category>
+    <category>
+        <pattern>ALHO E OLEO</pattern>
+        <template>
+           Receita de macarrão alho e óleo:\n
            \nIngredientes:\n
             - 5 dentes de alho amassados\n
             - 5 colheres de sopa de óleo\n
             - 1 colher de sopa de manteiga\n
             - Sal a gosto\n
-            - 500g de Macarrão\n
-        
+            - 500g de macarrão\n
             \nModo de preparo:\n
-            1. Amasse bem o alho juntamente com o sal, formando uma pasta.\n
-            2. Em uma frigideira, coloque o alho amassado e o óleo.\n
-            3. Frite em fogo médio sem deixar o alho queimar, só dourar.\n
-            4. Acrescente a manteiga e deixe ferver um pouco, só para incorporar bem o sabor, mexendo sempre.\n
-            5. Coloque sobre o macarrão imediatamente.\n
+            1. Amasse bem o alho juntamente com o sal, formando uma pasta\n
+            2. Em uma frigideira, coloque o alho amassado e o óleo\n
+            3. Frite em fogo médio sem deixar o alho queimar, só dourar\n
+            4. Acrescente a manteiga e deixe ferver um pouco, só para incorporar bem o sabor, mexendo sempre\n
+            5. Coloque sobre o macarrão imediatamente\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        <category>
-            <pattern>Pesto</pattern>
-            <template>
+        </template>
+    </category>
+    <category>
+        <pattern>PESTO</pattern>
+        <template>
             Receita de macarrão ao pesto:\n
            \nIngredientes:\n
             - 4 xícaras (chá) de água (800 ml)\n
             - folhas de 1 e meio maço de manjericão\n
             - meia colher (chá) de sal\n
-            - 1 xícara (chá) de Azeite de Oliva Extra Virgem\n
+            - 1 xícara (chá) de azeite de oliva extra virgem\n
             - 3 castanhas-do-pará picadas\n
             - 1 dente de alho inteiro e sem casca\n
             - 1 xícara (chá) de queijo parmesão ralado (100 g)\n
-            - 500g de Macarrão\n
-        
+            - 500g de macarrão\n
             \nModo de preparo:\n
-            1. Em uma panela pequena, coloque a água e leve ao fogo alto para aquecer. Junte as folhas de manjericão e deixe por 30 segundos. Retire do fogo, escorra a água e esprema as folhas.\n
-            2. No copo do liquidificador, coloque o manjericão aferventado, o sal, o Azeite, a castanha-do-pará, o alho e metade do queijo, e bata em potência média, por 2 minutos, ou até obter um creme\n
-            3. Regue o macarrão, misture e sirva em seguida, com o queijo ralado restante na superfície.\n
+            1. Em uma panela pequena, coloque a água e leve ao fogo alto para aquecer. Junte as folhas de manjericão e deixe por 30 segundos. Retire do fogo, escorra a água e esprema as folhas\n
+            2. No copo do liquidificador, coloque o manjericão aferventado, o sal, o azeite, a castanha-do-pará, o alho e metade do queijo, e bata em potência média, por 2 minutos, ou até obter um creme\n
+            3. Regue o macarrão, misture e sirva em seguida, com o queijo ralado restante na superfície\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        <category>
-            <pattern>Carbonara</pattern>
-            <template>
+        </template>
+    </category>
+    <category>
+        <pattern>CARBONARA</pattern>
+        <template>
             Receita de macarrão carbonara:\n
            \nIngredientes:\n
             - bacon picado a gosto\n
@@ -784,204 +675,212 @@
             - creme de leite se quiser dar um toque diferente à receita\n
             - queijo ralado a gosto\n
             - sal\n
-            - 500g de Macarrão\n
-        
+            - 500g de macarrão\n
             \nModo de preparo:\n
-            1. Frite bem o bacon, até ficar crocante (pode-se adicionar salame picado).\n
-            2. Coloque o macarrão para cozinhar em água e sal.\n
-            3. No refratário onde será servido o macarrão, bata bem os ovos com um garfo.\n
-            4. Tempere com sal e pimenta a gosto, e junte o queijo ralado, também a gosto.\n
-            5. Quando o macarrão estiver pronto, escorra e coloque (bem quente) sobre a mistura de ovos, misture bem.\n
-            6. O calor da massa cozinha os ovos.\n
-            7. Coloque o bacon, ainda quente, sobre o macarrão e sirva.\n
+            1. Frite bem o bacon, até ficar crocante (pode-se adicionar salame picado)\n
+            2. Coloque o macarrão para cozinhar em água e sal\n
+            3. No refratário onde será servido o macarrão, bata bem os ovos com um garfo\n
+            4. Tempere com sal e pimenta a gosto, e junte o queijo ralado, também a gosto\n
+            5. Quando o macarrão estiver pronto, escorra e coloque (bem quente) sobre a mistura de ovos, misture bem\n
+            6. O calor da massa cozinha os ovos\n
+            7. Coloque o bacon, ainda quente, sobre o macarrão e sirva\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-      
-
-    </topic>
-
-# Frango ---------------------------------------------------------------------------------------------------------------------------------------------
-<category>
-    <pattern>GOSTARIA DE FAZER UM FRANGO</pattern>
-    <template>
+        </template>
+    </category>
+    <category>
+        <pattern>GOSTARIA DE FAZER UM FRANGO</pattern>
+        <template>
         QUAL TIPO DE FRANGO VOCÊ DESEJA?\n
         - Frito\n
         - Assado\n
         - Milanesa\n
         <think>
-            <set name="topic">FRANGO</set>
-        </think>
-    </template>
-</category>
-
-    <topic name="Frango">
-
-        <category>
-            <pattern>Frito</pattern>
-            <template>
+                <set name="topic">FRANGO</set>
+            </think>
+        </template>
+    </category>
+    <category>
+        <pattern>FRITO</pattern>
+        <template>
             Receita de peito de frango frito:\n
            \nIngredientes:\n
-            - 5 filés de frango corte medio, batidos na tábua como se fosse bife\n
-            - 4 cabeças de alho batidas\n
-            - 3 colheres de oleo cheias\n
+            - 5 filés de frango corte médio, batidos na tábua como se fosse bife\n
+            - 4 dentes de alho batidos\n
+            - 3 colheres de óleo cheias\n
             - 1 pitada de pimenta-do-reino caprichada\n
             - 3 pitadas de salsa\n
-            - 1 pitada de de açafrão\n
+            - 1 pitada de açafrão\n
             - 1/2 cabeça de cebola cortada em rodelas\n
             - Sal a gosto\n
-        
             \nModo de preparo:\n
-            1. Tempere os filés com o sal a gosto e o alho batido, uns 15 minutos antes de fritar.\n
-            2. Coloque o óleo em uma frigideira e uma pitada de açafrão.\n
-            3. Em seguida os filés de frango e frite-os, virando de um lado para o outro.\n
-            4. Quando estiverem quase dourados coloque a pimenta-do-reino, salsa e a cebola, em toda panela bem espalhada.\n
-            5.Continue virando-os até dourar, assim que dourar apague o fogo e sirva.\n
+            1. Tempere os filés com o sal a gosto e o alho batido, uns 15 minutos antes de fritar\n
+            2. Coloque o óleo em uma frigideira e uma pitada de açafrão\n
+            3. Em seguida os filés de frango e frite-os, virando de um lado para o outro\n
+            4. Quando estiverem quase dourados coloque a pimenta-do-reino, salsa e a cebola, em toda panela bem espalhada\n
+            5. Continue virando-os até dourar, assim que dourar apague o fogo e sirva\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        <category>
-            <pattern>Assado</pattern>
-            <template>
-              Receita de sobrecoxa e coxa assado frito:\n
+        </template>
+    </category>
+    <category>
+        <pattern>ASSADO</pattern>
+        <template>
+            Receita de sobrecoxa e coxa assadas:\n
            \nIngredientes:\n
             - 2 kg de coxas e sobrecoxas\n
-            - 4 cabeças de alho batidas\n
+            - 4 dentes de alho batidos\n
             - pimenta-do-reino a gosto\n
             - 3 folhas de louro picadas\n
             - sal a gosto\n
             - 1 pitada de açafrão\n
             - orégano a gosto\n
             - 5 colheres de azeite\n
-        
             \nModo de preparo:\n
-            1. Misture todos os ingredientes com as coxas, Deixe descansando na geladeira por 2 horas.\n
-            2. Arrume as coxas numa assadeira.\n
-            3. Cubra com papel-alumínio.\n
-            4. Leve ao forno por 1 hora e após isso retirar o papel-alumínio.\n
-            5. Deixar por mais meia hora ou até dourar as coxas.\n
+            1. Misture todos os ingredientes com as coxas. Deixe descansando na geladeira por 2 horas\n
+            2. Arrume as coxas numa assadeira\n
+            3. Cubra com papel-alumínio\n
+            4. Leve ao forno por 1 hora e após isso retire o papel-alumínio\n
+            5. Deixe por mais meia hora ou até dourar as coxas\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        <category>
-            <pattern>Milanesa</pattern>
-            <template>
-            Receita de peito de frango a milanesa:\n
+        </template>
+    </category>
+    <category>
+        <pattern>MILANESA</pattern>
+        <template>
+            Receita de peito de frango à milanesa:\n
            \nIngredientes:\n
             - 1 kg de filés de peito de frango\n
             - 3 ovos batidos\n
             - Farinha de trigo\n
             - Tempero a gosto (sal, pimenta, limão, etc)\n
             - Farinha de rosca\n
-        
-        
             \nModo de preparo:\n
-            1. Tempere os filés de frango.\n
-            2. Em outro recipiente (prato) bata os ovos.\n
-            3. Em outro prato coloque a farinha de rosca.\n
-            4. E em um terceiro prato, o trigo.\n
-            5. Em seguida, pegue os filés já temperados e passe-os na farinha de trigo, nos ovos batidos e, por último, passe na farinha de rosca.\n
-            6. Frite os filés mergulhando em óleo, em fogo médio até que fiquem dourados.\n
-            7. Depois de fritos, coloque-os em papel absorvente para absorver a gordura em excesso.\n
+            1. Tempere os filés de frango\n
+            2. Em outro recipiente (prato) bata os ovos\n
+            3. Em outro prato coloque a farinha de rosca\n
+            4. E em um terceiro prato, o trigo\n
+            5. Em seguida, pegue os filés já temperados e passe-os na farinha de trigo, nos ovos batidos e, por último, passe na farinha de rosca\n
+            6. Frite os filés mergulhando em óleo, em fogo médio até que fiquem dourados\n
+            7. Depois de fritos, coloque-os em papel absorvente para absorver a gordura em excesso\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-    </topic>
-
-#Empada ---------------------------------------------------------------------------------------------------------------------------------------------
+        </template>
+    </category>
     <category>
-        <pattern>GOSTARIA DE FAZER UM EMPADA</pattern>
+        <pattern>GOSTARIA DE FAZER UMA EMPADA</pattern>
         <template>
-        QUAL TIPO DE Empada VOCÊ DESEJA?
-            <think>
-                <set name="topic">Empada</set>
+        QUAL TIPO DE EMPADA VOCÊ DESEJA?\n
+        - Empada de frango\n
+        - Empada com calabresa\n
+        - Empada com pepperoni\n
+        <think>
+                <set name="topic">EMPADA</set>
             </think>
         </template>
     </category>
-
-    <topic name="Empada">
-
-        <category>
-            <pattern>Empada PLUS</pattern>
-            <template>
+    <category>
+        <pattern>EMPADA DE FRANGO</pattern>
+        <template>
             Receita de Empada de frango:\n
            \nIngredientes:\n
             - 4 xícaras (chá) de farinha de trigo\n
-            - 1 ovos\n
+            - 1 ovo\n
             - 1 gema\n
             - 4 colheres (sopa) de manteiga\n
             - Tempero a gosto (sal, pimenta, limão, etc)\n
             - Água gelada: 2 a 4 colheres de sopa (se necessário, para dar o ponto)\n
             - Frango: 500g de peito cozido, desfiado e temperado\n
             - 1 cebola picada\n
-            - 2 dentes de alho  amassados\n
+            - 2 dentes de alho amassados\n
             - Requeijão cremoso: 1 copo (para dar cremosidade)\n
             - Azeite: 2 colheres de sopa para refogar\n
-
-                
             \nModo de preparo:\n
-            1. Refogue a cebola e o alho no azeite até dourarem.\n    
-            2. Adicione o frango desfiado, o molho de tomate, as azeitonas, o sal e a pimenta.\n
-            3. Misture o requeijão cremoso com o fogo já desligado.\n
-            4. Reserve o recheio em um recipiente até que ele esfrie completamente.\n
-            5. Misture a farinha, o sal e a manteiga gelada com a ponta dos dedos até formar uma farofa.\n
-            6. Adicione o ovo e amasse delicadamente até a massa ficar compacta e soltar das mãos.\n
-            7. Embrulhe a massa em plástico filme e leve à geladeira por 30 minutos.\n
-            8. Forre o fundo e as laterais das forminhas com pequenas porções da massa.\n
-            9. Coloque o recheio de frango já frio até o topo de cada forminha.\n
-            10. Abra o restante da massa com um rolo e cubra as forminhas, apertando as bordas para selar.\n
-            11. Pincele a gema batida por cima de cada empada.\n
-            12. Asse em forno pré-aquecido a 200°C por 35 a 40 minutos ou até dourar\n
+            1. Refogue a cebola e o alho no azeite até dourarem\n
+            2. Adicione o frango desfiado, o molho de tomate, as azeitonas, o sal e a pimenta\n
+            3. Misture o requeijão cremoso com o fogo já desligado\n
+            4. Reserve o recheio em um recipiente até que ele esfrie completamente\n
+            5. Misture a farinha, o sal e a manteiga gelada com a ponta dos dedos até formar uma farofa\n
+            6. Adicione o ovo e amasse delicadamente até a massa ficar compacta e soltar das mãos\n
+            7. Embrulhe a massa em plástico filme e leve à geladeira por 30 minutos\n
+            8. Forre o fundo e as laterais das forminhas com pequenas porções da massa\n
+            9. Coloque o recheio de frango já frio até o topo de cada forminha\n
+            10. Abra o restante da massa com um rolo e cubra as forminhas, apertando as bordas para selar\n
+            11. Pincele a gema batida por cima de cada empada\n
+            12. Asse em forno preaquecido a 200°C por 35 a 40 minutos ou até dourar\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        <category>
-            <pattern>Empada com CALABREZA</pattern>
-            <template>
-            RECEITA de \n
-            -------3\n
+        </template>
+    </category>
+    <category>
+        <pattern>EMPADA COM CALABRESA</pattern>
+        <template>
+            Receita de Empada com calabresa:\n
+            \nIngredientes:\n
+            - 4 xícaras (chá) de farinha de trigo\n
+            - 1 ovo\n
+            - 1 gema (para pincelar)\n
+            - 4 colheres (sopa) de manteiga\n
+            - Sal a gosto\n
+            - Água gelada: 2 a 4 colheres (sopa), se necessário\n
+            - 300g de calabresa picada em cubos\n
+            - 1 cebola picada\n
+            - 2 dentes de alho amassados\n
+            - 2 colheres (sopa) de azeite\n
+            \nModo de preparo:\n
+            1. Refogue a cebola e o alho no azeite até dourarem\n
+            2. Adicione a calabresa e frite até dourar\n
+            3. Reserve o recheio até esfriar\n
+            4. Misture a farinha, o sal e a manteiga gelada até formar uma farofa\n
+            5. Adicione o ovo e amasse até a massa ficar compacta\n
+            6. Embrulhe em plástico filme e leve à geladeira por 30 minutos\n
+            7. Forre as forminhas, coloque o recheio e cubra com massa\n
+            8. Pincele a gema batida\n
+            9. Asse em forno preaquecido a 200°C por 35 a 40 minutos ou até dourar\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        <category>
-            <pattern>Empada com peperone</pattern>
-            <template>
-            RECEITA:\n
-            ---4\n
+        </template>
+    </category>
+    <category>
+        <pattern>EMPADA COM PEPPERONI</pattern>
+        <template>
+            Receita de Empada com pepperoni:\n
+            \nIngredientes:\n
+            - 4 xícaras (chá) de farinha de trigo\n
+            - 1 ovo\n
+            - 1 gema (para pincelar)\n
+            - 4 colheres (sopa) de manteiga\n
+            - Sal a gosto\n
+            - Água gelada: 2 a 4 colheres (sopa), se necessário\n
+            - 300g de pepperoni fatiado\n
+            - 200g de muçarela ralada\n
+            - 1 cebola picada\n
+            - 2 colheres (sopa) de azeite\n
+            \nModo de preparo:\n
+            1. Refogue a cebola no azeite até dourar\n
+            2. Adicione o pepperoni e frite rapidamente\n
+            3. Misture a muçarela e reserve até esfriar\n
+            4. Misture a farinha, o sal e a manteiga gelada até formar uma farofa\n
+            5. Adicione o ovo e amasse até a massa ficar compacta\n
+            6. Embrulhe em plástico filme e leve à geladeira por 30 minutos\n
+            7. Forre as forminhas, coloque o recheio e cubra com massa\n
+            8. Pincele a gema batida\n
+            9. Asse em forno preaquecido a 200°C por 35 a 40 minutos ou até dourar\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-    </topic>
-
-# PORCO ---------------------------------------------------------------------------------------------------------------------------------------------
-<category>
-    <pattern>GOSTARIA DE FAZER UM PORCO</pattern>
-    <template>
+        </template>
+    </category>
+    <category>
+        <pattern>GOSTARIA DE FAZER UM PORCO</pattern>
+        <template>
         QUAL TIPO DE PORCO VOCÊ DESEJA?\n
         - Porco plus\n
         - Porco com bacon\n
         - Porco com batatas\n
         <think>
-            <set name="topic">Porco</set>
-        </think>
-    </template>
-</category>
-
-<topic name="Porco">
-
+                <set name="topic">PORCO</set>
+            </think>
+        </template>
+    </category>
     <category>
         <pattern>PORCO PLUS</pattern>
         <template>
-        RECEITA de Porco plus (Lombo assado com ervas)\n
-
-        INGREDIENTES:\n
+        Receita de Porco plus (Lombo assado com ervas):\n
+        \nIngredientes:\n
         - 1 peça de lombo suíno (cerca de 1,5kg)\n
         - 4 dentes de alho amassados\n
         - Suco de 1 limão\n
@@ -992,25 +891,22 @@
         - 1 colher de sopa de tomilho fresco picado\n
         - 1 cebola grande cortada em rodelas\n
         - 1 xícara de vinho branco seco\n
-
-        MODO DE PREPARO:\n
-        1. Tempere o lombo com alho, limão, azeite, sal, pimenta, alecrim e tomilho.\n
-        2. Deixe marinar por pelo menos 2 horas na geladeira.\n
-        3. Preaqueça o forno a 200°C.\n
-        4. Coloque a cebola no fundo de uma assadeira e posicione o lombo por cima.\n
-        5. Regue com o vinho branco.\n
-        6. Asse por aproximadamente 40 minutos, regando com o próprio molho a cada 10 minutos.\n
-        7. Sirva fatiado com o molho da assadeira.\n
+        \nModo de preparo:\n
+        1. Tempere o lombo com alho, limão, azeite, sal, pimenta, alecrim e tomilho\n
+        2. Deixe marinar por pelo menos 2 horas na geladeira\n
+        3. Preaqueça o forno a 200°C\n
+        4. Coloque a cebola no fundo de uma assadeira e posicione o lombo por cima\n
+        5. Regue com o vinho branco\n
+        6. Asse por aproximadamente 40 minutos, regando com o próprio molho a cada 10 minutos\n
+        7. Sirva fatiado com o molho da assadeira\n
         \nDESEJA VER OUTRA RECEITA?
         </template>
     </category>
-
     <category>
         <pattern>PORCO COM BACON</pattern>
         <template>
-        RECEITA de Porco com bacon (Filé mignon suíno envolto em bacon)\n
-
-        INGREDIENTES:\n
+        Receita de Porco com bacon (Filé mignon suíno envolto em bacon):\n
+        \nIngredientes:\n
         - 4 bifes de filé mignon suíno\n
         - 12 fatias de bacon\n
         - Sal e pimenta a gosto\n
@@ -1020,27 +916,24 @@
         - 1 xícara de vinho tinto seco\n
         - 1 xícara de caldo de carne\n
         - 1 colher de sopa de farinha de trigo\n
-
-        MODO DE PREPARO:\n
-        1. Tempere os bifes com sal e pimenta.\n
-        2. Enrole cada bife com 3 fatias de bacon e prenda com palitos.\n
-        3. Em uma frigideira grande, derreta a manteiga em fogo médio.\n
-        4. Doure os bifes por 3-4 minutos de cada lado. Reserve.\n
-        5. Na mesma frigideira, refogue a cebola e o alho até murcharem.\n
-        6. Polvilhe a farinha e mexa bem.\n
-        7. Acrescente o vinho e o caldo de carne, mexendo até engrossar.\n
-        8. Volte os bifes à frigideira e cozinhe por mais 10 minutos com a panela tampada.\n
-        9. Retire os palitos antes de servir.\n
+        \nModo de preparo:\n
+        1. Tempere os bifes com sal e pimenta\n
+        2. Enrole cada bife com 3 fatias de bacon e prenda com palitos\n
+        3. Em uma frigideira grande, derreta a manteiga em fogo médio\n
+        4. Doure os bifes por 3-4 minutos de cada lado. Reserve\n
+        5. Na mesma frigideira, refogue a cebola e o alho até murcharem\n
+        6. Polvilhe a farinha e mexa bem\n
+        7. Acrescente o vinho e o caldo de carne, mexendo até engrossar\n
+        8. Volte os bifes à frigideira e cozinhe por mais 10 minutos com a panela tampada\n
+        9. Retire os palitos antes de servir\n
         \nDESEJA VER OUTRA RECEITA?
         </template>
     </category>
-
     <category>
         <pattern>PORCO COM BATATAS</pattern>
         <template>
-        RECEITA de Porco com batatas (Costelinha assada com batatas)\n
-
-        INGREDIENTES:\n
+        Receita de Porco com batatas (Costelinha assada com batatas):\n
+        \nIngredientes:\n
         - 1,5kg de costelinha suína\n
         - 1kg de batatas descascadas e cortadas em cubos\n
         - 4 dentes de alho amassados\n
@@ -1051,45 +944,36 @@
         - 1 colher de chá de pimenta calabresa\n
         - 1 xícara de cerveja escura\n
         - Alecrim a gosto\n
-
-        MODO DE PREPARO:\n
-        1. Tempere a costelinha com alho, limão, azeite, sal, páprica e pimenta calabresa.\n
-        2. Deixe marinar por 3 horas na geladeira.\n
-        3. Preaqueça o forno a 180°C.\n
-        4. Em uma assadeira grande, coloque a costelinha e as batatas.\n
-        5. Regue com a cerveja e salpique alecrim.\n
-        6. Cubra com papel alumínio e asse por 1 hora.\n
-        7. Retire o papel alumínio e aumente a temperatura para 200°C.\n
-        8. Asse por mais 30 minutos até dourar.\n
-        9. Sirva com as batatas assadas.\n
+        \nModo de preparo:\n
+        1. Tempere a costelinha com alho, limão, azeite, sal, páprica e pimenta calabresa\n
+        2. Deixe marinar por 3 horas na geladeira\n
+        3. Preaqueça o forno a 180°C\n
+        4. Em uma assadeira grande, coloque a costelinha e as batatas\n
+        5. Regue com a cerveja e salpique alecrim\n
+        6. Cubra com papel alumínio e asse por 1 hora\n
+        7. Retire o papel alumínio e aumente a temperatura para 200°C\n
+        8. Asse por mais 30 minutos até dourar\n
+        9. Sirva com as batatas assadas\n
         \nDESEJA VER OUTRA RECEITA?
         </template>
     </category>
-
-</topic>
-
-# VEGETARIANO ---------------------------------------------------------------------------------------------------------------------------------------------
-<category>
-    <pattern>GOSTARIA DE FAZER UMA COMIDA VEGETARIANA</pattern>
-    <template>
+    <category>
+        <pattern>GOSTARIA DE FAZER UMA COMIDA VEGETARIANA</pattern>
+        <template>
         QUAL TIPO DE COMIDA VEGETARIANA VOCÊ DESEJA?\n
         - Salada plus\n
         - Salada de fruta\n
         - Salada com sazon\n
         <think>
-            <set name="topic">Vegetariana</set>
-        </think>
-    </template>
-</category>
-
-<topic name="Vegetariana">
-
+                <set name="topic">VEGETARIANA</set>
+            </think>
+        </template>
+    </category>
     <category>
         <pattern>SALADA PLUS</pattern>
         <template>
-        RECEITA de Salada plus (Salada completa com grão-de-bico e abacate)\n
-
-        INGREDIENTES:\n
+        Receita de Salada plus (Salada completa com grão-de-bico e abacate):\n
+        \nIngredientes:\n
         - 1 xícara de grão-de-bico cozido\n
         - 1 abacate maduro picado\n
         - 1 tomate picado\n
@@ -1100,23 +984,20 @@
         - 3 colheres de sopa de azeite\n
         - Sal e pimenta a gosto\n
         - 1 colher de sopa de sementes de gergelim\n
-
-        MODO DE PREPARO:\n
-        1. Em uma tigela grande, misture o grão-de-bico, abacate, tomate, pepino, cebola e rúcula.\n
-        2. Tempere com limão, azeite, sal e pimenta.\n
-        3. Misture delicadamente para não amassar o abacate.\n
-        4. Salpique as sementes de gergelim por cima.\n
-        5. Sirva imediatamente.\n
+        \nModo de preparo:\n
+        1. Em uma tigela grande, misture o grão-de-bico, abacate, tomate, pepino, cebola e rúcula\n
+        2. Tempere com limão, azeite, sal e pimenta\n
+        3. Misture delicadamente para não amassar o abacate\n
+        4. Salpique as sementes de gergelim por cima\n
+        5. Sirva imediatamente\n
         \nDESEJA VER OUTRA RECEITA?
         </template>
     </category>
-
     <category>
         <pattern>SALADA DE FRUTA</pattern>
         <template>
-        RECEITA de Salada de fruta (Salada de frutas com hortelã)\n
-
-        INGREDIENTES:\n
+        Receita de Salada de fruta (Salada de frutas com hortelã):\n
+        \nIngredientes:\n
         - 1 manga picada\n
         - 1 xícara de morangos picados\n
         - 1 banana fatiada\n
@@ -1126,23 +1007,20 @@
         - 1 colher de sopa de mel\n
         - Folhas de hortelã fresca\n
         - 1 colher de sopa de gengibre ralado (opcional)\n
-
-        MODO DE PREPARO:\n
-        1. Em uma tigela grande, coloque todas as frutas picadas.\n
-        2. Em um recipiente separado, misture o suco de laranja, o mel e o gengibre.\n
-        3. Despeje o molho sobre as frutas e misture delicadamente.\n
-        4. Decore com folhas de hortelã.\n
-        5. Leve à geladeira por 30 minutos antes de servir.\n
+        \nModo de preparo:\n
+        1. Em uma tigela grande, coloque todas as frutas picadas\n
+        2. Em um recipiente separado, misture o suco de laranja, o mel e o gengibre\n
+        3. Despeje o molho sobre as frutas e misture delicadamente\n
+        4. Decore com folhas de hortelã\n
+        5. Leve à geladeira por 30 minutos antes de servir\n
         \nDESEJA VER OUTRA RECEITA?
         </template>
     </category>
-
     <category>
         <pattern>SALADA COM SAZON</pattern>
         <template>
-        RECEITA de Salada com sazon (Salada de legumes com sazon e iogurte)\n
-
-        INGREDIENTES:\n
+        Receita de Salada com sazon (Salada de legumes com sazon e iogurte):\n
+        \nIngredientes:\n
         - 1 cenoura ralada\n
         - 1 beterraba ralada\n
         - 1 xícara de repolho roxo picado\n
@@ -1153,23 +1031,18 @@
         - Suco de 1/2 limão\n
         - 1 colher de sopa de sazon (tempero verde)\n
         - Sal a gosto\n
-
-        MODO DE PREPARO:\n
-        1. Em uma tigela, misture cenoura, beterraba, repolho, maçã, passas e nozes.\n
-        2. Em outro recipiente, misture o iogurte, o limão, o sazon e o sal.\n
-        3. Despeje o molho sobre a salada e misture bem.\n
-        4. Deixe descansar por 15 minutos para os sabores se integrarem.\n
-        5. Sirva em temperatura ambiente.\n
+        \nModo de preparo:\n
+        1. Em uma tigela, misture cenoura, beterraba, repolho, maçã, passas e nozes\n
+        2. Em outro recipiente, misture o iogurte, o limão, o sazon e o sal\n
+        3. Despeje o molho sobre a salada e misture bem\n
+        4. Deixe descansar por 15 minutos para os sabores se integrarem\n
+        5. Sirva em temperatura ambiente\n
         \nDESEJA VER OUTRA RECEITA?
         </template>
     </category>
-
-</topic>
-
-#Sobremesas ---------------------------------------------------------------------------------------------------------------------------------------------
-<category>
-    <pattern>GOSTARIA DE FAZER UMA SOBREMESA</pattern>
-    <template>
+    <category>
+        <pattern>GOSTARIA DE FAZER UMA SOBREMESA</pattern>
+        <template>
         QUAL TIPO DE SOBREMESA VOCÊ DESEJA?\n
         - Pudim\n
         - Brownie\n
@@ -1181,101 +1054,82 @@
         - Cheesecake\n
         - Torta de limão\n
         <think>
-            <set name="topic">SOBREMESAS</set>
-        </think>
-    </template>
-</category>
-
-    <topic name="SOBREMESAS">
-
-        <category>
-            <pattern>PUDIM</pattern>
-            <template>
-            RECEITA de Pudim
-            - Preparação da Calda: Em uma Panela, coloque 1 xícara açucar ao poucos na panela com o fogo baixo
-            até derreter e formar um caramelo. Acrescente a 200ml água quente aos poucos, mexendo com cuidado até dissolver tudo
-            despeje a calda na forma de pudim e espalhe bem no fundo e nas laterais.\n
-            RECEITA DE PUDIM\n
-
-            INGREDIENTES:\n
+                <set name="topic">SOBREMESAS</set>
+            </think>
+        </template>
+    </category>
+    <category>
+        <pattern>PUDIM</pattern>
+        <template>
+            Receita de Pudim:\n
+            \nIngredientes:\n
             - 1 xícara de açúcar (para a calda)\n
             - 200 ml de água quente\n
             - 1 lata de leite condensado\n
             - 2 medidas da lata de leite\n
             - 3 ovos\n
-
-            MODO DE PREPARO:\n
-
+            \nModo de preparo:\n
             Calda:\n
-            1. Em uma panela, coloque 1 xícara de açúcar em fogo baixo.\n
-            2. Mexa até derreter e formar um caramelo.\n
-            3. Acrescente 200 ml de água quente aos poucos, mexendo até dissolver completamente.\n
-            4. Despeje a calda na forma de pudim e espalhe no fundo e nas laterais.\n
-            
-            Pudim:
-            1. Bata no liquidificador o leite condensado, o leite e os ovos.\n
-            2. Despeje a mistura na forma caramelizada.\n
-            3. Asse em banho-maria por aproximadamente 1 hora e 30 minutos.\n
-            4. Deixe esfriar e leve à geladeira antes de desenformar.\n
+            1. Em uma panela, coloque 1 xícara de açúcar em fogo baixo\n
+            2. Mexa até derreter e formar um caramelo\n
+            3. Acrescente 200 ml de água quente aos poucos, mexendo até dissolver completamente\n
+            4. Despeje a calda na forma de pudim e espalhe no fundo e nas laterais\n
+            Pudim:\n
+            1. Bata no liquidificador o leite condensado, o leite e os ovos\n
+            2. Despeje a mistura na forma caramelizada\n
+            3. Asse em banho-maria por aproximadamente 1 hora e 30 minutos\n
+            4. Deixe esfriar e leve à geladeira antes de desenformar\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        <category>
-            <pattern>BROWNIE</pattern>
-            <template>
-            RECEITA de brownie:\n
-            INGREDIENTES:\n
+        </template>
+    </category>
+    <category>
+        <pattern>BROWNIE</pattern>
+        <template>
+            Receita de brownie:\n
+            \nIngredientes:\n
             - 200g de chocolate meio amargo\n
             - 100g de manteiga\n
             - 3 ovos\n
-            - 1 xícara de açúcar\n 
+            - 1 xícara de açúcar\n
             - 1/2 xícara de farinha de trigo\n
             - Sal\n
-
-            MODO DE PREPARO:
-            1. Derreta o chocolate meio amargo junto com a manteiga.\n
-            2. Em uma tigela, bata os ovos com o açúcar.\n
-            3. Adicione o chocolate derretido e misture bem.\n
-            4. Acrescente a farinha de trigo e o sal, mexendo até obter uma massa homogênea.\n
-            5. Despeje a massa em uma forma untada.\n
-            6. Asse em forno preaquecido a 180°C por aproximadamente 25 a 30 minutos.\n
-            7. Retire do forno, deixe esfriar e corte em pedaços.\n
+            \nModo de preparo:\n
+            1. Derreta o chocolate meio amargo junto com a manteiga\n
+            2. Em uma tigela, bata os ovos com o açúcar\n
+            3. Adicione o chocolate derretido e misture bem\n
+            4. Acrescente a farinha de trigo e o sal, mexendo até obter uma massa homogênea\n
+            5. Despeje a massa em uma forma untada\n
+            6. Asse em forno preaquecido a 180°C por aproximadamente 25 a 30 minutos\n
+            7. Retire do forno, deixe esfriar e corte em pedaços\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        <category>
-            <pattern>SORVETE</pattern>
-            <template>
-            RECEITA DE SORVETE
-
-            INGREDIENTES:
+        </template>
+    </category>
+    <category>
+        <pattern>SORVETE</pattern>
+        <template>
+            Receita de Sorvete:\n
+            \nIngredientes:\n
             - 1 lata de leite condensado\n
             - 2 caixas de creme de leite\n
             - 500 ml de leite\n
             - 1 colher de sopa de liga neutra\n
             - Essência ou sabor de sua preferência\n
-
-            MODO DE PREPARO:
-            1. Coloque todos os ingredientes no liquidificador.\n
-            2. Bata por aproximadamente 3 minutos, até obter uma mistura homogênea.\n
-            3. Despeje a mistura em um recipiente com tampa.\n
-            4. Leve ao congelador por cerca de 4 horas.\n
-            5. Retire do congelador e bata novamente para deixar o sorvete mais cremoso.\n
-            6. Volte ao congelador até firmar completamente.\n
-            7. Sirva gelado.\n
+            \nModo de preparo:\n
+            1. Coloque todos os ingredientes no liquidificador\n
+            2. Bata por aproximadamente 3 minutos, até obter uma mistura homogênea\n
+            3. Despeje a mistura em um recipiente com tampa\n
+            4. Leve ao congelador por cerca de 4 horas\n
+            5. Retire do congelador e bata novamente para deixar o sorvete mais cremoso\n
+            6. Volte ao congelador até firmar completamente\n
+            7. Sirva gelado\n
             \nDESEJA VER OUTRA RECEITA?
-            </template>
-        </category>
-
-        <category>
-            <pattern>Bolo</pattern>
-            <template>
-            
-            RECEITA DE BOLO DE CHOCOLATE
-
-            INGREDIENTES:
+        </template>
+    </category>
+    <category>
+        <pattern>BOLO</pattern>
+        <template>
+            Receita de Bolo de chocolate:\n
+            \nIngredientes:\n
             - 2 xícaras de farinha de trigo\n
             - 1 xícara de açúcar\n
             - 1 xícara de chocolate em pó\n
@@ -1283,332 +1137,282 @@
             - 1 xícara de leite\n
             - 1/2 xícara de óleo\n
             - 1 colher de sopa de fermento em pó\n
-
-            MODO DE PREPARO:
-            1. Preaqueça o forno a 180°C.\n
-            2. Em uma tigela, misture a farinha, o açúcar e o chocolate em pó.v
-            3. Adicione os ovos, o leite e o óleo, misturando até obter uma massa homogênea.\n
-            4. Acrescente o fermento e mexa delicadamente.\n
-            5. Despeje a massa em uma forma untada e enfarinhada.\n
-            6. Asse por aproximadamente 35 a 40 minutos.\n
-            7. Retire do forno, deixe esfriar e sirva.\n
-
+            \nModo de preparo:\n
+            1. Preaqueça o forno a 180°C\n
+            2. Em uma tigela, misture a farinha, o açúcar e o chocolate em pó\n
+            3. Adicione os ovos, o leite e o óleo, misturando até obter uma massa homogênea\n
+            4. Acrescente o fermento e mexa delicadamente\n
+            5. Despeje a massa em uma forma untada e enfarinhada\n
+            6. Asse por aproximadamente 35 a 40 minutos\n
+            7. Retire do forno, deixe esfriar e sirva\n
             \nDESEJA VER OUTRA RECEITA?
         </template>
     </category>
-
-<category>
-    <pattern>MOUSSE DE MARACUJA</pattern>
-    <template>
-        RECEITA DE MOUSSE DE MARACUJÁ\n
-
-        INGREDIENTES:\n
+    <category>
+        <pattern>MOUSSE DE MARACUJA</pattern>
+        <template>
+        Receita de Mousse de maracujá:\n
+        \nIngredientes:\n
         - 1 lata de leite condensado\n
         - 1 caixa de creme de leite\n
         - 1 xícara de suco concentrado de maracujá\n
-
-        MODO DE PREPARO:\n
-        1. Coloque todos os ingredientes no liquidificador.\n
-        2. Bata por aproximadamente 3 minutos.\n
-        3. Despeje em uma travessa ou taças.\n
-        4. Leve à geladeira por pelo menos 2 horas.\n
-        5. Sirva gelado.\n
-
-        DESEJA VER OUTRA RECEITA?
+        \nModo de preparo:\n
+        1. Coloque todos os ingredientes no liquidificador\n
+        2. Bata por aproximadamente 3 minutos\n
+        3. Despeje em uma travessa ou taças\n
+        4. Leve à geladeira por pelo menos 2 horas\n
+        5. Sirva gelado\n
+        \nDESEJA VER OUTRA RECEITA?
     </template>
-</category>
-
-<category>
-    <pattern>PAVE</pattern>
-    <template>
-        RECEITA DE PAVÊ
-
-        INGREDIENTES:
+    </category>
+    <category>
+        <pattern>PAVE</pattern>
+        <template>
+        Receita de Pavê:\n
+        \nIngredientes:\n
         - 1 pacote de bolacha maisena\n
         - 1 lata de leite condensado\n
         - 500 ml de leite\n
         - 2 colheres de sopa de amido de milho\n
         - 1 caixa de creme de leite\n
-
-        MODO DE PREPARO:
-        1. Dissolva o amido em um pouco de leite.\n
-        2. Misture com o restante do leite e o leite condensado.\n
-        3. Leve ao fogo até engrossar.\n
-        4. Adicione o creme de leite e misture.\n
-        5. Monte camadas de creme e bolacha.\n
-        6. Leve à geladeira por 4 horas antes de servir.\n
-
-        DESEJA VER OUTRA RECEITA?
+        \nModo de preparo:\n
+        1. Dissolva o amido em um pouco de leite\n
+        2. Misture com o restante do leite e o leite condensado\n
+        3. Leve ao fogo até engrossar\n
+        4. Adicione o creme de leite e misture\n
+        5. Monte camadas de creme e bolacha\n
+        6. Leve à geladeira por 4 horas antes de servir\n
+        \nDESEJA VER OUTRA RECEITA?
     </template>
-</category>
-
-<category>
-    <pattern>BRIGADEIRO</pattern>
-    <template>
-        RECEITA DE BRIGADEIRO\n
-
-        INGREDIENTES:\n
+    </category>
+    <category>
+        <pattern>BRIGADEIRO</pattern>
+        <template>
+        Receita de Brigadeiro:\n
+        \nIngredientes:\n
         - 1 lata de leite condensado\n
         - 1 colher de sopa de manteiga\n
         - 4 colheres de sopa de chocolate em pó\n
         - Granulado para decorar\n
-
-        MODO DE PREPARO:
-        1. Misture o leite condensado, a manteiga e o chocolate em pó em uma panela.\n
-        2. Cozinhe em fogo baixo, mexendo sempre.\n
-        3. Quando desgrudar do fundo da panela, desligue o fogo.\n
-        4. Deixe esfriar.\n
-        5. Enrole os brigadeiros e passe no granulado.\n
-
+        \nModo de preparo:\n
+        1. Misture o leite condensado, a manteiga e o chocolate em pó em uma panela\n
+        2. Cozinhe em fogo baixo, mexendo sempre\n
+        3. Quando desgrudar do fundo da panela, desligue o fogo\n
+        4. Deixe esfriar\n
+        5. Enrole os brigadeiros e passe no granulado\n
         \nDESEJA VER OUTRA RECEITA?
     </template>
-</category>
-
-<category>
-    <pattern>CHEESECAKE</pattern>
-    <template>
-        RECEITA DE CHEESECAKE
-
-        INGREDIENTES:
+    </category>
+    <category>
+        <pattern>CHEESECAKE</pattern>
+        <template>
+        Receita de Cheesecake:\n
+        \nIngredientes:\n
         - 200g de biscoito triturado\n
         - 100g de manteiga derretida\n
         - 300g de cream cheese\n
         - 1 lata de leite condensado\n
         - 1 caixa de creme de leite\n
-
-        MODO DE PREPARO:
-        1. Misture o biscoito triturado com a manteiga.\n
-        2. Forre o fundo de uma forma com essa mistura.\n
-        3. Bata o cream cheese, o leite condensado e o creme de leite.\n
-        4. Despeje sobre a base de biscoito.\n
-        5. Leve à geladeira por pelo menos 6 horas.\n
-        6. Sirva gelado.\n
-
+        \nModo de preparo:\n
+        1. Misture o biscoito triturado com a manteiga\n
+        2. Forre o fundo de uma forma com essa mistura\n
+        3. Bata o cream cheese, o leite condensado e o creme de leite\n
+        4. Despeje sobre a base de biscoito\n
+        5. Leve à geladeira por pelo menos 6 horas\n
+        6. Sirva gelado\n
         \nDESEJA VER OUTRA RECEITA?
     </template>
-</category>
-
-<category>
-    <pattern>TORTA DE LIMAO</pattern>
-    <template>
-        RECEITA DE TORTA DE LIMÃO\n
-
-        INGREDIENTES:\n
+    </category>
+    <category>
+        <pattern>TORTA DE LIMAO</pattern>
+        <template>
+        Receita de Torta de limão:\n
+        \nIngredientes:\n
         - 200g de biscoito triturado\n
         - 100g de manteiga derretida\n
         - 1 lata de leite condensado\n
         - 1/2 xícara de suco de limão\n
         - 1 caixa de creme de leite\n
-
-        MODO DE PREPARO:
-        1. Misture o biscoito triturado com a manteiga.\n
-        2. Forre o fundo de uma forma com essa mistura.\n
-        3. Misture o leite condensado, o suco de limão e o creme de leite.\n
-        4. Despeje sobre a base de biscoito.\n
-        5. Leve à geladeira por pelo menos 4 horas.\n
-        6. Sirva gelado.\n
-
+        \nModo de preparo:\n
+        1. Misture o biscoito triturado com a manteiga\n
+        2. Forre o fundo de uma forma com essa mistura\n
+        3. Misture o leite condensado, o suco de limão e o creme de leite\n
+        4. Despeje sobre a base de biscoito\n
+        5. Leve à geladeira por pelo menos 4 horas\n
+        6. Sirva gelado\n
         \nDESEJA VER OUTRA RECEITA?
     </template>
-</category>
-
-    </topic>
-#Drinks ---------------------------------------------------------------------------------------------------------------------------------------------
-
-<category>
+    </category>
+    <category>
     <pattern>GOSTARIA DE FAZER UM DRINK</pattern>
     <template>
         QUAL TIPO DE DRINK VOCÊ DESEJA?\n
         - Alcoólico\n
         - Não alcoólico\n
-
-        \nDeseja ver outra receita?
-    </template>
-     <think>
+        <think>
             <set name="topic">DRINKS</set>
         </think>
+    </template>
 </category>
-
-<topic name="DRINKS">
-
-    <category>
-        <pattern>ALCOOLICO</pattern>
-        <template>
-            Temos as seguintes bebidas alcoólicas:\n
-            - Caipirinha\n
-            - Mojito\n
-            - Gin Tônica\n
-            - Cerveja\n
-            \nDeseja ver outra receita?
-        </template>
-             <think>
+<category>
+    <pattern>ALCOOLICO</pattern>
+    <template>
+        Temos as seguintes bebidas alcoólicas:\n
+        - Caipirinha\n
+        - Mojito\n
+        - Gin Tônica\n
+        - Cerveja\n
+        \nDeseja ver outra receita?\n
+        <think>
             <set name="topic">ALCOOLICO</set>
         </think>
-    </category>
-
-    <category>
-        <pattern>NAO ALCOOLICO</pattern>
-        <template>
-            Temos as seguintes bebidas não alcoólicas:\n
-            - Suco de Laranja\n
-            - Refrigerante\n
-            - Água com gás\n
-            - Milkshake\n
-            \nDeseja ver outra receita?
-        </template>
-                     <think>
+    </template>
+</category>
+<category>
+    <pattern>NAO ALCOOLICO</pattern>
+    <template>
+        Temos as seguintes bebidas não alcoólicas:\n
+        - Suco de Laranja\n
+        - Refrigerante\n
+        - Água com gás\n
+        - Milkshake\n
+        \nDeseja ver outra receita?\n
+        <think>
             <set name="topic">NAO ALCOOLICO</set>
         </think>
-    </category>
-
-<topic name="ALCOOLICO">
+    </template>
+</category>
+<category>
+    <pattern>CAIPIRINHA</pattern>
+    <template>
+        Receita da Caipirinha:\n
+        \nIngredientes:\n
+        - 1 limão cortado em 4 partes\n
+        - 2 colheres de açúcar\n
+        - 50ml de cachaça\n
+        - Gelo\n
+        \nModo de preparo:\n
+        1. Macere o limão com o açúcar\n
+        2. Adicione o gelo e a cachaça\n
+        3. Mexa bem e sirva\n
+        \nDeseja ver outra receita?
+    </template>
+</category>
+<category>
+    <pattern>MOJITO</pattern>
+    <template>
+        Receita do Mojito:\n
+        \nIngredientes:\n
+        - 6 folhas de hortelã\n
+        - 1 limão cortado\n
+        - 2 colheres de açúcar\n
+        - 50ml de rum branco\n
+        - Água com gás\n
+        - Gelo\n
+        \nModo de preparo:\n
+        1. Macere hortelã, limão e açúcar\n
+        2. Adicione gelo e rum\n
+        3. Complete com água com gás\n
+        4. Mexa delicadamente\n
+        \nDeseja ver outra receita?
+    </template>
+</category>
+<category>
+    <pattern>GIN TONICA</pattern>
+    <template>
+        Receita do Gin Tônica:\n
+        \nIngredientes:\n
+        - 50ml de gin\n
+        - 150ml de água tônica\n
+        - Rodela de limão ou laranja\n
+        - Gelo\n
+        \nModo de preparo:\n
+        1. Encha o copo com gelo\n
+        2. Adicione o gin\n
+        3. Complete com água tônica\n
+        4. Decore com a rodela\n
+        \nDeseja ver outra receita?
+    </template>
+</category>
+<category>
+    <pattern>CERVEJA</pattern>
+    <template>
+        Como servir cerveja:\n
+        \nIngredientes:\n
+        - 1 copo gelado\n
+        - 300ml de cerveja de sua preferência\n
+        \nModo de preparo:\n
+        1. Incline o copo a 45°\n
+        2. Despeje a cerveja cuidadosamente\n
+        3. Endireite o copo ao final\n
+        \nDeseja ver outra receita?
+    </template>
+</category>
+<category>
+    <pattern>SUCO DE LARANJA</pattern>
+    <template>
+        Receita do Suco de Laranja:\n
+        \nIngredientes:\n
+        - 4 laranjas maduras\n
+        - Açúcar a gosto\n
+        - Gelo (opcional)\n
+        \nModo de preparo:\n
+        1. Corte as laranjas ao meio\n
+        2. Esprema até extrair todo o suco\n
+        3. Adoce a gosto\n
+        4. Sirva com gelo se desejar\n
+        \nDeseja ver outra receita?
+    </template>
+</category>
+<category>
+    <pattern>REFRIGERANTE</pattern>
+    <template>
+        Como servir refrigerante:\n
+        \nIngredientes:\n
+        - 1 copo com gelo\n
+        - 300ml de refrigerante de sua preferência\n
+        - 1 rodela de limão (opcional)\n
+        \nModo de preparo:\n
+        1. Encha o copo com gelo\n
+        2. Despeje o refrigerante\n
+        3. Decore com limão se quiser\n
+        \nDeseja ver outra receita?
+    </template>
+</category>
+<category>
+    <pattern>AGUA COM GAS</pattern>
+    <template>
+        Receita da Água com Gás:\n
+        \nIngredientes:\n
+        - 300ml de água com gás\n
+        - Gelo\n
+        - Rodela de limão ou laranja\n
+        \nModo de preparo:\n
+        1. Encha o copo com gelo\n
+        2. Adicione a água com gás\n
+        3. Decore com a fruta\n
+        \nDeseja ver outra receita?
+    </template>
+</category>
+<category>
+    <pattern>MILKSHAKE</pattern>
+    <template>
+        Receita do Milkshake:\n
+        \nIngredientes:\n
+        - 2 bolas de sorvete (creme/morango/chocolate)\n
+        - 200ml de leite\n
+        - Calda a gosto\n
+        - Chantilly (opcional)\n
+        \nModo de preparo:\n
+        1. Coloque o sorvete e o leite no liquidificador\n
+        2. Bata até ficar homogêneo\n
+        3. Adicione calda a gosto\n
+        4. Sirva com chantilly se desejar\n
+        \nDeseja ver outra receita?
+    </template>
+</category>
     <category>
-
-        <pattern>CAIPIRINHA</pattern>
-        <template>
-            Receita da Caipirinha:\n
-            \nIngredientes:\n
-            - 1 limão cortado em 4 partes\n
-            - 2 colheres de açúcar\n
-            - 50ml de cachaça\n
-            - Gelo\n
-            \nModo de preparo:\n
-            1. Macere o limão com o açúcar\n
-            2. Adicione o gelo e a cachaça\n
-            3. Mexa bem e sirva\n
-            \nDeseja ver outra receita?
-        </template>
+        <pattern>*</pattern>
+        <template>Eu não entendi. Pode repetir?</template>
     </category>
-
-    <category>
-        <pattern>MOJITO</pattern>
-        <template>
-            Receita do Mojito:\n
-            \nIngredientes:\n
-            - 6 folhas de hortelã\n
-            - 1 limão cortado\n
-            - 2 colheres de açúcar\n
-            - 50ml de rum branco\n
-            - Água com gás\n
-            - Gelo\n
-            \nModo de preparo:\n
-            1. Macere hortelã, limão e açúcar\n
-            2. Adicione gelo e rum\n
-            3. Complete com água com gás\n
-            4. Mexa delicadamente\n
-            \nDeseja ver outra receita?
-        </template>
-    </category>
-
-    <category>
-        <pattern>GIN TONICA</pattern>
-        <template>
-            Receita do Gin Tônica:\n
-            \nIngredientes:\n
-            - 50ml de gin\n
-            - 150ml de água tônica\n
-            - Rodela de limão ou laranja\n
-            - Gelo\n
-            \nModo de preparo:\n
-            1. Encha o copo com gelo\n
-            2. Adicione o gin\n
-            3. Complete com água tônica\n
-            4. Decore com a rodela\n
-            \nDeseja ver outra receita?
-        </template>
-    </category>
-
-    <category>
-        <pattern>CERVEJA</pattern>
-        <template>
-            Como servir cerveja:\n
-            \nIngredientes:\n
-            - 1 copo gelado\n
-            - 300ml de cerveja de sua preferência\n
-            \nModo de preparo:\n
-            1. Incline o copo a 45°\n
-            2. Despeje a cerveja cuidadosamente\n
-            3. Endireite o copo ao final\n
-            \nDeseja ver outra receita?
-        </template>
-    </category>
-
-    </topic>
-<topic name="NAO ALCOOLICO">
-
-    <category>
-        <pattern>SUCO DE LARANJA</pattern>
-        <template>
-            Receita do Suco de Laranja:\n
-            \nIngredientes:\n
-            - 4 laranjas maduras\n
-            - Açúcar a gosto\n
-            - Gelo (opcional)\n
-            \nModo de preparo:\n
-            1. Corte as laranjas ao meio\n
-            2. Esprema até extrair todo o suco\n
-            3. Adoce a gosto\n
-            4. Sirva com gelo se desejar\n
-            \nDeseja ver outra receita?
-        </template>
-    </category>
-
-    <category>
-        <pattern>REFRIGERANTE</pattern>
-        <template>
-            Como servir refrigerante:\n
-            \nIngredientes:\n
-            - 1 copo com gelo\n
-            - 300ml de refrigerante de sua preferência\n
-            - 1 rodela de limão (opcional)\n
-            \nModo de preparo:\n
-            1. Encha o copo com gelo\n
-            2. Despeje o refrigerante\n
-            3. Decore com limão se quiser\n
-            \nDeseja ver outra receita?
-        </template>
-    </category>
-
-    <category>
-        <pattern>AGUA COM GAS</pattern>
-        <template>
-            Receita da Água com Gás:\n
-            \nIngredientes:\n
-            - 300ml de água com gás\n
-            - Gelo\n
-            - Rodela de limão ou laranja\n
-            \nModo de preparo:\n
-            1. Encha o copo com gelo\n
-            2. Adicione a água com gás\n
-            3. Decore com a fruta\n
-            \nDeseja ver outra receita?
-        </template>
-    </category>
-
-    <category>
-        <pattern>MILKSHAKE</pattern>
-        <template>
-            Receita do Milkshake:\n
-            \nIngredientes:\n
-            - 2 bolas de sorvete (creme/morango/chocolate)\n
-            - 200ml de leite\n
-            - Calda a gosto\n
-            - Chantilly (opcional)\n
-            \nModo de preparo:\n
-            1. Coloque o sorvete e o leite no liquidificador\n
-            2. Bata até ficar homogêneo\n
-            3. Adicione calda a gosto\n
-            4. Sirva com chantilly se desejar\n
-            \nDeseja ver outra receita?
-        </template>
-    </category>
-</topic>
-</topic>
-
-#Error
-    <category>
-        <pattern> * </pattern>
-        <template>Eu não entendi pode Repetir?.</template>
-    </category>
-
 </aiml>
